@@ -6,7 +6,7 @@
 
 - **作業系統**: Ubuntu 22.04
 - **網路環境**: Intel 企業網路 (需要 proxy)
-- **Proxy 伺服器**: `proxy-png.intel.com:912`
+- **Proxy 伺服器**: `Proxy-dmz.intel.com:912`
 - **GitHub 帳號**: godskill0728
 - **Copilot 訂閱**: GitHub Copilot Business (intel-innersource)
 
@@ -56,8 +56,8 @@ npm ERR! FetchError: request to https://registry.npmjs.org/@github/copilot faile
 
 ```bash
 # 設定 npm proxy
-npm config set proxy http://proxy-png.intel.com:912
-npm config set https-proxy http://proxy-png.intel.com:912
+npm config set proxy http://Proxy-dmz.intel.com:912
+npm config set https-proxy http://Proxy-dmz.intel.com:912
 npm config set strict-ssl false
 ```
 
@@ -80,7 +80,7 @@ npm ERR! errno -13
 npm install -g @github/copilot
 
 # 或使用系統 Node.js 需要 sudo
-sudo npm install -g @github/copilot --proxy=http://proxy-png.intel.com:912 --https-proxy=http://proxy-png.intel.com:912 --strict-ssl=false
+sudo npm install -g @github/copilot --proxy=http://Proxy-dmz.intel.com:912 --https-proxy=http://Proxy-dmz.intel.com:912 --strict-ssl=false
 ```
 
 ### 問題 4: GitHub 認證失敗
@@ -156,8 +156,8 @@ nvm alias default 22
 
 ```bash
 # 設定 proxy (Intel 網路環境)
-npm config set proxy http://proxy-png.intel.com:912
-npm config set https-proxy http://proxy-png.intel.com:912
+npm config set proxy http://Proxy-dmz.intel.com:912
+npm config set https-proxy http://Proxy-dmz.intel.com:912
 npm config set strict-ssl false
 ```
 
@@ -322,8 +322,8 @@ npm config get proxy
 npm config get https-proxy
 
 # 重新設定
-npm config set proxy http://proxy-png.intel.com:912
-npm config set https-proxy http://proxy-png.intel.com:912
+npm config set proxy http://Proxy-dmz.intel.com:912
+npm config set https-proxy http://Proxy-dmz.intel.com:912
 npm config set strict-ssl false
 ```
 
@@ -349,8 +349,8 @@ alias copi="copilot -i"
 npm config list
 
 # 應該包含:
-proxy = "http://proxy-png.intel.com:912"
-https-proxy = "http://proxy-png.intel.com:912"
+proxy = "http://Proxy-dmz.intel.com:912"
+https-proxy = "http://Proxy-dmz.intel.com:912"
 strict-ssl = false
 ```
 
@@ -364,4 +364,3 @@ strict-ssl = false
 ## 更新日期
 
 2025-12-09
-
