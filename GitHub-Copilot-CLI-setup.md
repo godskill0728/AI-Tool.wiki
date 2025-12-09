@@ -7,7 +7,6 @@
 - **作業系統**: Ubuntu 22.04
 - **網路環境**: Intel 企業網路 (需要 proxy)
 - **Proxy 伺服器**: `Proxy-dmz.intel.com:912`
-- **GitHub 帳號**: godskill0728
 - **Copilot 訂閱**: GitHub Copilot Business (intel-innersource)
 
 ## 問題與解決方案
@@ -264,7 +263,7 @@ copilot --version
 
 # 3. 檢查 GitHub 認證
 gh auth status
-# 預期: ✓ Logged in to github.com as godskill0728
+# 預期: ✓ Logged in to github.com as xxxxxxx
 
 # 4. 測試 Copilot
 copi "現在幾點?"
