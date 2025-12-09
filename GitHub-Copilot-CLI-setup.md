@@ -365,6 +365,3 @@ strict-ssl = false
 
 2025-12-09
 
-## 作者
-
-配置完成於 Intel 企業環境，使用 AST2700 OpenBMC 開發環境。
